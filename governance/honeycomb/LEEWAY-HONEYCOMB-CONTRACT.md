@@ -12,7 +12,7 @@ WHO = Creator, 4citeB4U, and authenticated LeeWay project collaborators.
 WHERE = governance/honeycomb/LEEWAY-HONEYCOMB-CONTRACT.md.
 WHEN = 2026-11-28.
 HOW = Require a versioned manifest and reusable admission workflow in every participating repository.
-LICENSE = Existing repository license terms remain unchanged.
+LICENSE: Existing repository license terms remain unchanged.
 -->
 
 # LeeWay Honeycomb Contract

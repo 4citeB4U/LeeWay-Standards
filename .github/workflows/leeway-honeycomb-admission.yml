@@ -9,7 +9,7 @@
 # WHERE = .github/workflows/leeway-honeycomb-admission.yml.
 # WHEN = 2026-11-28.
 # HOW = Validate the project manifest and optionally enforce canonical file governance.
-# LICENSE = Existing repository license terms remain unchanged.
+# LICENSE: Existing repository license terms remain unchanged.
 name: LeeWay Honeycomb Admission
 
 on:

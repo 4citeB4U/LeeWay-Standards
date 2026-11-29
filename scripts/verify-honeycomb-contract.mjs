@@ -12,7 +12,7 @@ WHO = Creator, 4citeB4U, and authenticated LeeWay automation.
 WHERE = scripts/verify-honeycomb-contract.mjs.
 WHEN = 2026-11-28.
 HOW = Parse a committed JSON manifest and fail closed on identity or storage-contract drift.
-LICENSE = Existing repository license terms remain unchanged.
+LICENSE: Existing repository license terms remain unchanged.
 */
 
 import fs from 'node:fs/promises';
