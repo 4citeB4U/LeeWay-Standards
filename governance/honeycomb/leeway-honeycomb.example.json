@@ -1,0 +1,21 @@
+{
+  "schema": "leeway.honeycomb.project.v1",
+  "projectId": "replace-with-project-identity",
+  "governanceMode": "enforce",
+  "authority": {
+    "centralOwner": "4citeB4U",
+    "standardsRepository": "4citeB4U/LeeWay-Standards",
+    "admissionWorkflow": "4citeB4U/LeeWay-Standards/.github/workflows/leeway-honeycomb-admission.yml@main"
+  },
+  "canonicalBindings": {
+    "formula": "4citeB4U/Leeway-formula-live",
+    "runtimeFabric": "4citeB4U/Leeway-Runtime-Fabric",
+    "continuum": "4citeB4U/LeeWay-Continuum",
+    "receiptAuthority": "4citeB4U/Receipt-Authority"
+  },
+  "storage": {
+    "sourceSystem": "GITHUB_REPOSITORY",
+    "durableStateSystem": "LEEWAY_CONTINUUM",
+    "derivedArtifacts": "HASH_BOUND_FORMULA_DERIVATIVES_ONLY"
+  }
+}

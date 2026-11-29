@@ -1,0 +1,54 @@
+# LEEWAY HEADER — DO NOT REMOVE
+# REGION: LEEWAY.HONEYCOMB.GOVERNANCE
+# TAG: LEEWAY.HONEYCOMB.ADMISSION_WORKFLOW.MAIN
+# DISCOVERY_PIPELINE: Voice → Intent → Location → Vertical → Ranking → Render
+# 5WH:
+# WHAT = Reusable admission workflow for LeeWay Honeycomb project cells.
+# WHY = Bind every participating application repository to the central authority chain.
+# WHO = Creator, 4citeB4U, and authenticated GitHub Actions callers.
+# WHERE = .github/workflows/leeway-honeycomb-admission.yml.
+# WHEN = 2026-11-28.
+# HOW = Validate the project manifest and optionally enforce canonical file governance.
+# LICENSE: Existing repository license terms remain unchanged.
+name: LeeWay Honeycomb Admission
+
+on:
+  workflow_call:
+    inputs:
+      contract-path:
+        description: Path to the project's committed Honeycomb manifest.
+        required: false
+        default: leeway-honeycomb.json
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  admit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out caller project
+        uses: actions/checkout@v4
+
+      - name: Check out canonical standards
+        uses: actions/checkout@v4
+        with:
+          repository: 4citeB4U/LeeWay-Standards
+          ref: main
+          path: .leeway/standards
+
+      - name: Validate Honeycomb authority binding
+        run: node .leeway/standards/scripts/verify-honeycomb-contract.mjs --manifest "$GITHUB_WORKSPACE/${{ inputs.contract-path }}"
+
+      - name: Read requested enforcement mode
+        id: mode
+        run: echo "value=$(node -p \"require('./${{ inputs.contract-path }}').governanceMode\")" >> "$GITHUB_OUTPUT"
+
+      - name: Enforce canonical file governance
+        if: steps.mode.outputs.value == 'enforce'
+        run: node .leeway/standards/scripts/auto-enforce-file-governance.mjs --strict --root "$GITHUB_WORKSPACE"
+
+      - name: Report governance drift
+        if: steps.mode.outputs.value == 'observe'
+        run: node .leeway/standards/scripts/auto-enforce-file-governance.mjs --root "$GITHUB_WORKSPACE" || true

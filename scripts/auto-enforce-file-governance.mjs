@@ -28,7 +28,7 @@ const __dirname = path.dirname(__filename);
 const standardsRoot = path.resolve(__dirname, '..');
 
 const SUPPORTED_EXTENSIONS = new Set(['.js', '.jsx', '.ts', '.tsx', '.mjs', '.cjs', '.md', '.py', '.ps1', '.html', '.htm', '.yaml', '.yml']);
-const SKIP_SEGMENTS = new Set(['node_modules', '.git', 'dist', 'build', 'coverage', '.next', '__quarantine__']);
+const SKIP_SEGMENTS = new Set(['node_modules', '.git', '.leeway', 'dist', 'build', 'coverage', '.next', '__quarantine__']);
 const DISCOVERY_PIPELINE = 'Voice → Intent → Location → Vertical → Ranking → Render';
 
 function parseArgs(argv) {
