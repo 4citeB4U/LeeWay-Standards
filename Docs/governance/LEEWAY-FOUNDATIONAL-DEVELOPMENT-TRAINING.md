@@ -2,6 +2,7 @@
 LEEWAY HEADER — DO NOT REMOVE
 REGION: LEEWAY.ECOSYSTEM.FOUNDATIONAL.TRAINING
 TAG: LEEWAY.CREATOR.FOUNDATIONAL.DEVELOPMENT.DIRECTIVE
+DISCOVERY_PIPELINE: Voice → Intent → Location → Vertical → Ranking → Render
 5WH:
 WHAT = Establish foundational development and executable learning.
 WHY = Convert development and training into actual system capability.
@@ -9,7 +10,7 @@ WHO = Creator/Human Authority and existing governed contributors.
 WHERE = Entire LeeWay ecosystem.
 WHEN = Upon canonical adoption until explicit Creator conclusion.
 HOW = Existing engineering, execution, verification and learning paths.
-LICENSE = Existing repository terms unchanged.
+LICENSE: Existing repository terms unchanged.
 -->
 
 # LeeWay Foundational Development and Training
