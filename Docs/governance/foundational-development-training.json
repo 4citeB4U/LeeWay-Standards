@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "1.0.0",
+  "directive": "LEEWAY_FOUNDATIONAL_DEVELOPMENT_TRAINING",
+  "status": "CREATOR_REQUESTED_PENDING_CANONICAL_ADOPTION",
+  "requestedMode": "FOUNDATIONAL_DEVELOPMENT_TRAINING",
+  "subsequentMode": "REGULAR_OPERATIONAL_TRAINING",
+  "scope": "ENTIRE_ECOSYSTEM",
+  "authority": {
+    "duplicateAuthorityPermitted": false,
+    "role": "CREATOR_HUMAN_AUTHORITY",
+    "canonicalRepository": "4citeB4U/LeeWay-Standards",
+    "existingAuthorityRequired": true
+  },
+  "transition": {
+    "regularScheduleTransitionRequired": true,
+    "automatic": false,
+    "expirationUtc": null,
+    "creatorExplicitDeclarationRequired": true
+  },
+  "foundationalDevelopment": {
+    "persistentKnowledgeAdoption": true,
+    "engineeringTraining": true,
+    "mathematicalDevelopment": true,
+    "operationalLearning": true,
+    "executableCapabilityDevelopment": true,
+    "systemConstruction": true,
+    "affectedRegressionTesting": true
+  },
+  "acceleration": {
+    "requireRegularScheduledTraining": false,
+    "globalGateBypass": false,
+    "repeatCompletedComputationWithoutCause": false,
+    "continueIndependentAuthorizedDevelopment": true,
+    "waitForUnrelatedCommercialWork": false,
+    "distinguishDevelopmentFromProduction": true,
+    "repeatQualifiedTraining": false,
+    "restartWholeMissionOnPartialFailure": false,
+    "consolidateAdministrativeProcessing": true,
+    "duplicateEvidencePackaging": false
+  },
+  "safeguards": {
+    "applicableExecutionAuthorizationRequired": true,
+    "privacyRequired": true,
+    "rollbackRequired": true,
+    "authenticReceiptCustodyRequired": true,
+    "resourceOwnershipRequired": true,
+    "tenantIsolationRequired": true,
+    "independentProductionVerificationRequired": true,
+    "originalFormulaIntegrityRequired": true,
+    "existingAuthenticationRequired": true
+  },
+  "knowledgeAdoption": {
+    "consumers": [
+      "AGENT_LEE",
+      "MACHINE_CONSCIOUSNESS"
+    ],
+    "operationalLearning": "DIGITAL_BRAIN_AND_CONTINUUM",
+    "executableReadbackRequired": true,
+    "verifiedEngineering": "EXISTING_CANONICAL_SOURCE",
+    "reusableExecution": "EXISTING_AGENT_SKILLS",
+    "syntheticEvidenceClassificationRequired": true,
+    "independentVerificationWhenApplicable": true,
+    "dispatch": "EXISTING_RUNTIME_FABRIC",
+    "verifiedMathematics": "EXISTING_MATHEMATICAL_CAPABILITY",
+    "automaticUnverifiedPromotion": false
+  },
+  "departments": [
+    "MACHINE_CONSCIOUSNESS",
+    "DIGITAL_BRAIN",
+    "CONTINUUM",
+    "AGENT_LEE",
+    "FORMULA",
+    "GPU",
+    "LDWMD",
+    "VRAM_DATABASE",
+    "RUNTIME_FABRIC",
+    "AGENT_SKILLS",
+    "MODEL_HUB",
+    "VOICE_FABRIC",
+    "VISION_FABRIC",
+    "DEVICE_BRIDGE",
+    "VIRTUAL_TABLET",
+    "MASTER_TABLET",
+    "WEBSITE",
+    "HOSTING",
+    "PRODUCTION_PIPELINE",
+    "VERITAS",
+    "RECEIPT_AUTHORITY",
+    "LEARNING_LEDGER",
+    "EXISTING_APPLICATIONS",
+    "EXISTING_AGENTS_AND_WORKERS"
+  ],
+  "activation": {
+    "status": "NOT_ACTIVATED",
+    "runtimeConsumptionObserved": false,
+    "operationalReadbackObserved": false,
+    "canonicalMergeObserved": false
+  }
+}
