@@ -1,7 +1,7 @@
 # LeeWay Mining Hybrid Acceleration Amendment
 
-**Authority:** Creator — Leonard Lee  
-**Status:** Creator-directed proposed amendment; canonical integration pending  
+**Authority:** Creator — Leonard Lee
+**Status:** Creator-directed proposed amendment; canonical integration pending
 **Scope:** LeeWay Mining Company only
 
 LeeWay GPU remains the sole general-purpose computational authority. This amendment creates no ecosystem-wide physical-GPU permission.
