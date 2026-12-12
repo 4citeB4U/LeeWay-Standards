@@ -122,5 +122,108 @@
       "DUPLICATE_LEDGER_OR_QUEUE",
       "FALSE_PRODUCTION_CLAIM"
     ]
+  },
+  "elasticSovereignHosting": {
+    "status": "REVIEW_REQUIRED_NOT_RUNTIME_ENFORCED",
+    "directiveDate": "2026-12-12",
+    "lawReferences": [
+      "LAW_02",
+      "LAW_03",
+      "LAW_05",
+      "LAW_11",
+      "LAW_12",
+      "LAW_14",
+      "R01-R25"
+    ],
+    "source": "Docs/governance/LEEWAY-CANONICAL-ENGINEERING-LAWS.md",
+    "clauseIds": [
+      "SH-E01",
+      "SH-E02",
+      "SH-E03",
+      "SH-E04",
+      "SH-E05",
+      "SH-E06",
+      "SH-E07"
+    ],
+    "logicalGpuPerTenant": 1,
+    "cpuOnlyCompatibleWorkloads": true,
+    "optionalPhysicalAccelerators": true,
+    "scaleTarget": {
+      "minimumEligibleCpuResources": 1,
+      "designTargetCpuResources": 1000000,
+      "hardcodedFleetLimitProhibited": true,
+      "qualificationRequired": true
+    },
+    "customerStarterCategories": [
+      "DEVICE",
+      "HUGGING_FACE",
+      "WEBSITE",
+      "GITHUB"
+    ],
+    "starterVisibility": "FIRST_SUCCESSFUL_ONBOARDING",
+    "missingCapacityStates": [
+      "UNLINKED",
+      "UNVERIFIED",
+      "UNAVAILABLE",
+      "BLOCKED"
+    ],
+    "resourceLifecycle": [
+      "DISCOVERED",
+      "REGISTERED",
+      "AUTHORIZED",
+      "REACHABLE",
+      "MEASURED",
+      "STANDBY",
+      "RESERVED",
+      "ACTIVE",
+      "RELEASING",
+      "DRAINING",
+      "UPGRADING",
+      "OFFLINE",
+      "REVOKED",
+      "QUARANTINED"
+    ],
+    "selection": "EXISTING_FORMULA_RUNTIME_RESOURCE_GOVERNOR_SPARSE_ACTIVATION",
+    "requirements": [
+      "TENANT_ISOLATION",
+      "EXPLICIT_REVOCABLE_CROSS_TENANT_CONSENT",
+      "CUSTOMER_OWNED_TABLET_WEBSITE_UNIFIED_PRIVATE_REPOSITORY",
+      "DYNAMIC_PROVIDER_IDENTITY_LINKING",
+      "PHYSICAL_AND_BILLING_DEDUPLICATION",
+      "PROVIDER_ELIGIBILITY_AND_QUOTA",
+      "PROTECTED_CRITICAL_HOSTING",
+      "WORKLOAD_PARTITION_AND_AGGREGATION",
+      "CONFIRMED_RELEASE_AND_RECONCILIATION",
+      "VERSIONED_DRAIN_UPGRADE_ROLLBACK",
+      "STALE_WORKER_FENCING",
+      "IDEMPOTENT_COMMIT",
+      "DURABLE_EXISTING_AUTHORITY_RECOVERY",
+      "NO_DUPLICATE_AUTHORITIES",
+      "NO_FIXED_HOST_OR_ACCOUNT_IDENTITY",
+      "NO_CREATOR_PRIVATE_SOURCE_DISTRIBUTION"
+    ],
+    "acceptanceCases": [
+      "SINGLE_DEVICE_CPU_ONLY",
+      "STARTER_FOUR_CATEGORIES_WITH_MISSING_RESOURCES",
+      "ADD_REMOVE_CPU_GPU_ACCOUNT",
+      "PHYSICAL_AND_BILLING_DEDUP",
+      "TENANT_REVOKE_DENY",
+      "SPARSE_CONCURRENT_SELECTION",
+      "AGGREGATE_RESERVATION_RECONCILIATION",
+      "PROTECT_CRITICAL_SERVICES",
+      "ROLLING_UPGRADE_AND_ROLLBACK",
+      "TWO_DISTINCT_AUTHENTICATED_PHYSICAL_NODES_OVERLAPPING_PARTITIONS",
+      "NODE_LOSS_AND_PRIMARY_PC_INDEPENDENCE",
+      "MEASURED_INCREMENTAL_FLEET_SCALE",
+      "INDEPENDENT_VERITAS_AND_AUTHORIZED_READBACK"
+    ],
+    "forbidden": [
+      "FAKE_CAPACITY",
+      "ACCOUNT_QUOTA_EVASION",
+      "UNAUTHORIZED_PROVIDER_WORKLOAD",
+      "SILENT_CROSS_TENANT_SHARING",
+      "CONTIGUOUS_REMOTE_RAM_CLAIM",
+      "FALSE_PRODUCTION_QUALIFICATION"
+    ]
   }
 }
