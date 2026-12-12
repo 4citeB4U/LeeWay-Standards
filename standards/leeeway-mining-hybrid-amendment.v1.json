@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "leeway.mining.hybrid-amendment.v1",
+  "authority": "4citeB4U/LeeWay-Standards",
+  "scope": "LEEWAY_MINING_COMPANY",
+  "status": "CREATOR_DIRECTED_PROPOSED_NOT_RUNTIME_ENFORCED",
+  "leeWayGpu": {
+    "ecosystemDefault": "LEEWAY_GPU_ONLY",
+    "miningPrimary": "LEEWAY_GPU",
+    "minimumScheduledSharePercent": 80
+  },
+  "optionalPhysicalGpu": {
+    "enabledByScope": "LEEWAY_MINING_COMPANY",
+    "maximumScheduledSharePercent": 20,
+    "accountingUnit": "ELIGIBLE_SCHEDULED_WORK_SLICE",
+    "noThroughputClaim": true
+  },
+  "admissionRequirements": [
+    "AUTHENTICATED_DEVICE_IDENTITY",
+    "VALID_RESOURCE_PERMISSION",
+    "MINING_SECURITY_CLASSIFICATION",
+    "MINING_ISOLATION_DEMONSTRATED",
+    "HEALTH_ACCEPTABLE",
+    "DEVICE_ONLINE",
+    "ORIGINAL_RUNTIME_ADMISSION"
+  ],
+  "withdrawal": [
+    "REVOCATION",
+    "DEVICE_LOSS",
+    "HEALTH_FAILURE",
+    "STALE_PERMISSION",
+    "ISOLATION_FAILURE"
+  ],
+  "recovery": [
+    "FENCE_UNFINISHED_WORK",
+    "PREVENT_DUPLICATE_EXECUTION",
+    "REASSIGN_THROUGH_LEEWAY_EXECUTION",
+    "MEASURE_RESULTING_THROUGHPUT"
+  ],
+  "disallowedAuthority": [
+    "MODIFY_GOLDEN_FORMULA",
+    "MODIFY_LEEWAY_STANDARDS",
+    "ALLOCATE_OWN_RESOURCES",
+    "ADMIT_DEVICES",
+    "ISSUE_PERMISSIONS",
+    "ACCESS_OTHER_DEPARTMENTS",
+    "CHANGE_PAYOUT_DESTINATION",
+    "SIGN_BITCOIN",
+    "ACCESS_SPENDING_KEYS",
+    "APPROVE_FINANCIAL_MOVEMENT",
+    "ISSUE_VERITAS_DECISION",
+    "CREATE_AUTHORITATIVE_RECEIPT",
+    "ADMIT_LEARNING_LEDGER"
+  ],
+  "productionStatus": "NOT_ADMITTED",
+  "independentVerification": "NOT_EXECUTED",
+  "receiptStatus": "NOT_ADMITTED",
+  "learningLedgerStatus": "NOT_ADMITTED"
+}
