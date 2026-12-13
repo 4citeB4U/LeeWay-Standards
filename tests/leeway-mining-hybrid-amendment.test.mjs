@@ -1,3 +1,17 @@
+/*
+LEEWAY HEADER - DO NOT REMOVE
+REGION: TESTS.GOVERNANCE.MINING
+TAG: LEEWAY.TESTS.GOVERNANCE.MINING.HYBRID.V1
+5WH:
+WHAT = Automated tests for the Mining-only hybrid acceleration amendment
+WHY = Verify LeeWay GPU primacy, 80/20 scheduling, scope and authority-transfer denials
+WHO = LeeWay Standards / Leonard Lee
+WHERE = tests/leeway-mining-hybrid-amendment.test.mjs
+WHEN = 2026-12-12
+HOW = Reads the machine-readable amendment and asserts its governing invariants
+LICENSE: Existing LeeWay Standards repository terms remain unchanged
+*/
+
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';

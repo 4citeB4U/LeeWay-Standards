@@ -1,3 +1,17 @@
+<!--
+LEEWAY HEADER - DO NOT REMOVE
+REGION: LEEWAY.STANDARDS.GOVERNANCE.MINING
+TAG: LEEWAY.STANDARDS.GOVERNANCE.MINING.HYBRID.ACCELERATION.V1
+5WH:
+WHAT = LeeWay Mining Company hybrid physical-accelerator amendment
+WHY = Preserve ecosystem-wide LeeWay GPU primacy while defining the exclusive Mining exception
+WHO = LeeWay Standards / Leonard Lee
+WHERE = Docs/governance/LEEWAY-MINING-HYBRID-ACCELERATION-AMENDMENT-20261212.md
+WHEN = 2026-12-12
+HOW = Canonical Markdown contract with source-only proposed status and explicit non-expansion boundaries
+LICENSE: Existing LeeWay Standards repository terms remain unchanged
+-->
+
 # LeeWay Mining Hybrid Acceleration Amendment
 
 **Authority:** Creator — Leonard Lee
