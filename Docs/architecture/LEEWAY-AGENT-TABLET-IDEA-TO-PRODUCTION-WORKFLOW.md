@@ -1,3 +1,19 @@
+<!--
+LEEWAY HEADER — DO NOT REMOVE
+DISCOVERY_PIPELINE: Voice → Intent → Location → Vertical → Ranking → Render
+REGION: LEEWAY.STANDARDS.ARCHITECTURE
+TAG: LEEWAY.STANDARDS.TABLET.WORKFLOW
+5WH:
+WHAT = Describe proposed Tablet idea-to-product operating workflow.
+WHY = Preserve traceable product lifecycle and application handoffs.
+WHO = LeeWay Standards maintainers and authorized reviewers.
+WHERE = Docs/architecture/LEEWAY-AGENT-TABLET-IDEA-TO-PRODUCTION-WORKFLOW.md
+WHEN = 2026-12-14 header remediation; original proposal preserved.
+HOW = Define stage outcomes, roles, evidence gates and workflow.
+LICENSE: Existing repository and file terms remain unchanged.
+AUTHORITY: Proposed source only; not production acceptance.
+-->
+
 # LeeWay Agent Tablet: Idea-to-Product Operating Workflow
 
 **Status:** Proposed operating model; individual app integrations and stage completion must be qualified with evidence.
