@@ -1,3 +1,19 @@
+<!--
+LEEWAY HEADER — DO NOT REMOVE
+DISCOVERY_PIPELINE: Voice → Intent → Location → Vertical → Ranking → Render
+REGION: LEEWAY.STANDARDS.ARCHITECTURE
+TAG: LEEWAY.STANDARDS.ECOSYSTEM.RELATIONSHIPS
+5WH:
+WHAT = Describe proposed functional ecosystem relationships.
+WHY = Preserve canonical component boundaries and avoid invented dependencies.
+WHO = LeeWay Standards maintainers and authorized reviewers.
+WHERE = Docs/architecture/LEEWAY-FUNCTIONAL-ECOSYSTEM-RELATIONSHIP-MODEL.md
+WHEN = 2026-12-14 header remediation; original proposal preserved.
+HOW = Define relationship vocabulary, functional groups, system contracts and lifecycle gates.
+LICENSE: Existing repository and file terms remain unchanged.
+AUTHORITY: Proposed source only; not production acceptance.
+-->
+
 # LeeWay Functional Ecosystem Relationship Model
 
 Status: Proposed baseline subject to repository audits. Scope: exact user-listed repositories/endpoints; no scope expansion.
