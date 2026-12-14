@@ -1,3 +1,19 @@
+<!--
+LEEWAY HEADER — DO NOT REMOVE
+DISCOVERY_PIPELINE: Voice → Intent → Location → Vertical → Ranking → Render
+REGION: LEEWAY.STANDARDS.ARCHITECTURE
+TAG: LEEWAY.STANDARDS.TABLET.QUALIFICATION
+5WH:
+WHAT = Document proposed Tablet lifecycle acceptance checklist.
+WHY = Require observable evidence before qualification.
+WHO = LeeWay Standards maintainers and authorized reviewers.
+WHERE = Docs/governance/LEEWAY-AGENT-TABLET-LIFECYCLE-QUALIFICATION-CHECKLIST.md
+WHEN = 2026-12-14 header remediation; original proposal preserved.
+HOW = List workspace, adapter, stage, proof and custody checks.
+LICENSE: Existing repository and file terms remain unchanged.
+AUTHORITY: Proposed source only; not production acceptance.
+-->
+
 # Tablet Product Lifecycle Acceptance and Qualification Checklist
 
 This checklist is a proposed qualification aid, not a declaration of existing operational proof.
