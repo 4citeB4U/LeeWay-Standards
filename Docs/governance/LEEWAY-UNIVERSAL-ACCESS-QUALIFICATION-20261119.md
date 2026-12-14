@@ -1,5 +1,6 @@
 <!--
 LEEWAY HEADER — DO NOT REMOVE
+DISCOVERY_PIPELINE: Voice → Intent → Location → Vertical → Ranking → Render
 REGION: LEEWAY.STANDARDS.UNIVERSAL_ACCESS.QUALIFICATION
 TAG: LEEWAY.UNIVERSAL_ACCESS.QUALIFICATION.20261119
 5WH:
@@ -9,7 +10,7 @@ WHO = Creator, LeeWay Standards maintainers, product owners, Runtime owners, and
 WHERE = Docs/governance/LEEWAY-UNIVERSAL-ACCESS-QUALIFICATION-20261119.md.
 WHEN = 2026-11-19 America/Chicago.
 HOW = Define a testable customer billing lifecycle and self-hosted operator path, execute focused regression tests, and keep provider costs distinct.
-LICENSE = MIT
+LICENSE: MIT
 -->
 
 # LeeWay free setup, active service, and backend ownership qualification — 2026-11-19
