@@ -1,3 +1,19 @@
+<!--
+LEEWAY HEADER — DO NOT REMOVE
+DISCOVERY_PIPELINE: Voice → Intent → Location → Vertical → Ranking → Render
+REGION: LEEWAY.STANDARDS.SH01
+TAG: LEEWAY.SH01.AUTHORITY_AUDIT
+5WH:
+WHO = LeeWay Standards governance.
+WHAT = Read-only source inventory and gap register.
+WHEN = 2026-10-28 historical audit; leading metadata repaired 2026-12-14.
+WHERE = standards/SH01_SOVEREIGN_AUDIT.md.
+WHY = Preserve unique canonical owners.
+HOW = GitHub source checks and separate production gates.
+LICENSE: MIT (existing audit header).
+STATUS: Audit evidence, not a Veritas PASS.
+-->
+
 # SH-01 — Sovereign Ecosystem Authority and Dependency Checkpoint
 
 <!-- REGION: LEEWAY.STANDARDS.SH01
