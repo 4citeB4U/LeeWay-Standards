@@ -1,5 +1,6 @@
 <!--
 LEEWAY HEADER — DO NOT REMOVE
+DISCOVERY_PIPELINE: Voice → Intent → Location → Vertical → Ranking → Render
 REGION: LEEWAY.STANDARDS.GOVERNANCE.PROPOSALS
 TAG: LEEWAY.STANDARDS.GOVERNANCE.WORKFORCE_LOOP_ALIGNMENT.V1
 5WH:
@@ -9,7 +10,7 @@ WHO = LeeWay Standards owner and Creator; reviewers independent of implementatio
 WHERE = standards/proposals/LEEWAY-WORKFORCE-LOOP-ALIGNMENT.md
 WHEN = 2026-10-29
 HOW = Apply the original R01-R25 and Laws 01-12 to the existing Digital Workforce mission/qualification contract
-LICENSE = Existing repository and owner terms
+LICENSE: Existing repository and owner terms
 -->
 
 # Workforce excellence inside the original LeeWay Engineering Loop — proposal
