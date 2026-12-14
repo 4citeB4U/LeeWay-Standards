@@ -1,5 +1,6 @@
 <!--
 LEEWAY HEADER — DO NOT REMOVE
+DISCOVERY_PIPELINE: Voice → Intent → Location → Vertical → Ranking → Render
 REGION: LEEWAY.STANDARDS.SH01.ESTATE.SCOPE
 TAG: LEEWAY.SH01.READONLY.ESTATE.SERVICE.AUDIT
 5WH:
@@ -9,7 +10,7 @@ WHEN = 2026-10-28 source-readback checkpoint.
 WHERE = standards/SH01_ESTATE_SCOPE_AND_SERVICE_EVIDENCE_20261028.md.
 WHY = Reconcile real service/authority owners before sovereign hosting integration or source promotion.
 HOW = GitHub connected repository listing; exact README/package and Runtime source blob readback; referenced PR/issue inspection.
-LICENSE = Existing LeeWay Standards repository terms; no third-party content imported.
+LICENSE: Existing LeeWay Standards repository terms; no third-party content imported.
 -->
 # SH-01 — Account scope, source evidence and service-owner audit (extension to PR #61)
 
