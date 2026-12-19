@@ -93,7 +93,7 @@
       "STORAGE_UNIVERSE": "Three-zone isolation: Device Digital Brain SQLite, Scoped File Universe (atomic .tmp -> SHA-256 -> rename), and Immutable Receipt/Continuum Ledgers.",
       "VISION_FABRIC": "Synchronized multi-camera and screen perception with local edge filtering, JIT consent, and visible OS observation banner.",
       "VOICE_FABRIC": "Full-duplex sub-second offline STT/TTS with hardware AEC, barge-in interruption, and Bluetooth routing.",
-      "ACCESS_ZERO_TRUST": "Pocket-ID / ZITADEL + Hardware Keystore/Enclave + non-replayed operationDigest + OS Trust signing custody."
+      "ACCESS_ZERO_TRUST": "ZITADEL + Hardware Keystore/Enclave + non-replayed operationDigest + OS Trust signing custody."
     }
   },
   "part4_ResearchToMasteryLearningLaw": {
