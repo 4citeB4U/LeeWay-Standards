@@ -1,3 +1,18 @@
+<!--
+LEEWAY HEADER — DO NOT REMOVE
+REGION: LEEWAY.STANDARDS.PACKAGE
+TAG: LEEWAY.STANDARDS.PACKAGE.RECEIPTS.README
+DISCOVERY_PIPELINE: Voice → Intent → Location → Vertical → Ranking → Render
+5WH:
+WHAT = Document receipt output location and reserved packaged distribution folder.
+WHY = Preserve distinction between runtime receipts and packaged distribution artifacts.
+WHO = LeeWay Standards
+WHERE = packages/standards/receipts/README.md
+WHEN = 2026-12-18 metadata correction; not original authorship
+HOW = Existing Markdown folder note unchanged.
+LICENSE: Existing repository terms; no new license asserted
+-->
+
 Runtime receipts are written to LeeWay-Standards/receipts.
 This folder is reserved for packaged distribution artifacts.
 

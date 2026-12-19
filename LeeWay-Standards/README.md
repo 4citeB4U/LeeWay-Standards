@@ -1,3 +1,18 @@
+<!--
+LEEWAY HEADER — DO NOT REMOVE
+REGION: LEEWAY.STANDARDS.LEEWAYT
+TAG: LEEWAY.STANDARDS.LEEWAYT.README
+DISCOVERY_PIPELINE: Voice → Intent → Location → Vertical → Ranking → Render
+5WH:
+WHAT = Introduce LEEWAYT Innovations sovereign runtime, architecture, and command reference.
+WHY = Preserve the existing repository overview, deployment options, and operating guidance.
+WHO = Leeway Innovations / LeeWay Standards
+WHERE = LeeWay-Standards/README.md
+WHEN = 2026-12-18 metadata correction; not original authorship
+HOW = Existing Markdown overview, setup commands, and reference sections unchanged.
+LICENSE: Existing repository terms; no new license asserted
+-->
+
 ![LeeWay Standards](public/LeeWayStandards.png)
 
 # LEEWAY™ INNOVATIONS  

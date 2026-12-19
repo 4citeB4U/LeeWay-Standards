@@ -1,3 +1,18 @@
+<!--
+LEEWAY HEADER — DO NOT REMOVE
+REGION: LEEWAY.STANDARDS.PACKAGE
+TAG: LEEWAY.STANDARDS.PACKAGE.README
+DISCOVERY_PIPELINE: Voice → Intent → Location → Vertical → Ranking → Render
+5WH:
+WHAT = Introduce the Standards Service Agents package and layer execution/projection rules.
+WHY = Document package scope and preserve execution chain and projection governance.
+WHO = LeeWay Standards
+WHERE = packages/standards/README.md
+WHEN = 2026-12-18 metadata correction; not original authorship
+HOW = Existing Markdown package overview and rules unchanged.
+LICENSE: Existing repository terms; no new license asserted
+-->
+
 # Standards Service Agents
 
 This package anchors the always-on Service Agent Layer in LeeWay-Standards.

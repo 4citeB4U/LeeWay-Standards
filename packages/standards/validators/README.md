@@ -1,3 +1,18 @@
+<!--
+LEEWAY HEADER — DO NOT REMOVE
+REGION: LEEWAY.STANDARDS.PACKAGE
+TAG: LEEWAY.STANDARDS.PACKAGE.VALIDATORS.README
+DISCOVERY_PIPELINE: Voice → Intent → Location → Vertical → Ranking → Render
+5WH:
+WHAT = Document validator hosting location and standards contract consumption.
+WHY = Preserve validator ownership and contract dependency guidance.
+WHO = LeeWay Standards
+WHERE = packages/standards/validators/README.md
+WHEN = 2026-12-18 metadata correction; not original authorship
+HOW = Existing Markdown directory note unchanged.
+LICENSE: Existing repository terms; no new license asserted
+-->
+
 Validators are hosted in LeeWay-Standards/src and consume standards contracts.
 
 

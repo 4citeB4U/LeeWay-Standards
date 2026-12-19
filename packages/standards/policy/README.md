@@ -1,3 +1,18 @@
+<!--
+LEEWAY HEADER — DO NOT REMOVE
+REGION: LEEWAY.STANDARDS.PACKAGE
+TAG: LEEWAY.STANDARDS.PACKAGE.POLICY.README
+DISCOVERY_PIPELINE: Voice → Intent → Location → Vertical → Ranking → Render
+5WH:
+WHAT = Identify the canonical policy source of truth path.
+WHY = Preserve policy ownership pointer without duplicating policy content.
+WHO = LeeWay Standards
+WHERE = packages/standards/policy/README.md
+WHEN = 2026-12-18 metadata correction; not original authorship
+HOW = Existing Markdown pointer statement unchanged.
+LICENSE: Existing repository terms; no new license asserted
+-->
+
 Policy source of truth is LeeWay-Standards/.leeway/layer-policy.json.
 
 

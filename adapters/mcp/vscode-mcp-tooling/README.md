@@ -1,16 +1,21 @@
-<!-- LEEWAY HEADER BLOCK -->
-<!-- File: vscode-mcp-tooling/README.md -->
-<!-- Purpose: Agent Lee OS MCP tooling documentation -->
-<!-- Security: LEEWAY-CORE-2026 compliant -->
-<!-- Performance: Optimized for sovereign agentic MCP tooling -->
-<!-- Discovery: Part of Agent Lee OS compliance pipeline -->
 <!--
-LEEWAY HEADER BLOCK
-File: vscode-mcp-tooling/README.md
-Purpose: MCP Tooling documentation for Agent Lee OS
-Security: LEEWAY-CORE-2026 compliant
-Performance: Sovereign MCP integration
-Discovery: Part of Agent Lee OS documentation
+LEEWAY HEADER — DO NOT REMOVE
+REGION: LEEWAY.ADAPTERS.MCP
+TAG: LEEWAY.ADAPTERS.MCP.VSCODE_TOOLING.README
+DISCOVERY_PIPELINE: Voice → Intent → Location → Vertical → Ranking → Render
+5WH:
+WHAT = MCP tooling documentation for Agent Lee OS and vscode-mcp-tooling.
+WHY = Explain local tooling keys, commands, and optional HTTP bridge usage.
+WHO = LeeWay Standards
+WHERE = adapters/mcp/vscode-mcp-tooling/README.md
+WHEN = 2026-12-18 metadata correction; not original authorship
+HOW = Markdown setup notes and command reference for local MCP tooling.
+FILE: vscode-mcp-tooling/README.md
+PURPOSE: MCP Tooling documentation for Agent Lee OS
+SECURITY: LEEWAY-CORE-2026 compliant
+PERFORMANCE: Sovereign MCP integration; optimized for sovereign agentic MCP tooling
+DISCOVERY: Part of Agent Lee OS documentation; part of Agent Lee OS compliance pipeline
+LICENSE: Existing repository terms; no new license asserted
 -->
 
 # VS Code MCP Tooling

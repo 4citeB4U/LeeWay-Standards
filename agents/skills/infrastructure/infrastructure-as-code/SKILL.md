@@ -1,5 +1,6 @@
-/*
+<!--
 LEEWAY HEADER — DO NOT REMOVE
+DISCOVERY_PIPELINE: Voice → Intent → Location → Vertical → Ranking → Render
 
 REGION: AI.SKILL.INFRASTRUCTURE
 TAG: AI.SKILL.INFRASTRUCTURE.INFRASTRUCTURE_AS_CODE
@@ -28,9 +29,8 @@ AUDIT
 ASSIGNED_SACRED_AGENTS:
 L5_Governance: BrainSentinel.ts, L5_Governance: LeewayStandardsAgent.ts
 
-LICENSE:
-MIT
-*/
+LICENSE: MIT
+-->
 
 > **SOVEREIGN ALIGNMENT:** This skill is strictly executed by L5_Governance: BrainSentinel.ts, L5_Governance: LeewayStandardsAgent.ts. No unassigned Clones may natively execute this without Hive Mind routing.
 

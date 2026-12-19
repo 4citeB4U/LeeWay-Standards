@@ -1,5 +1,6 @@
-/*
+<!--
 LEEWAY HEADER — DO NOT REMOVE
+DISCOVERY_PIPELINE: Voice → Intent → Location → Vertical → Ranking → Render
 
 REGION: AI.SKILL.AI_ML
 TAG: AI.SKILL.AI_ML.ML_MODEL_DEVELOPMENT
@@ -28,9 +29,8 @@ AUDIT
 ASSIGNED_SACRED_AGENTS:
 L8_Delivery: AgentLee.ts (Prime Override)
 
-LICENSE:
-MIT
-*/
+LICENSE: MIT
+-->
 
 > **SOVEREIGN ALIGNMENT:** This skill is strictly executed by L8_Delivery: AgentLee.ts (Prime Override). No unassigned Clones may natively execute this without Hive Mind routing.
 

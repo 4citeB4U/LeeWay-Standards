@@ -1,5 +1,6 @@
-/*
+<!--
 LEEWAY HEADER — DO NOT REMOVE
+DISCOVERY_PIPELINE: Voice → Intent → Location → Vertical → Ranking → Render
 
 REGION: AI.AGENT.PATTERNS
 TAG: AI.AGENT.PATTERNS.AGENT_DESIGN_PATTERNS
@@ -28,9 +29,8 @@ AUDIT
 ASSIGNED_SACRED_AGENTS:
 L8_Delivery: AgentLee.ts, L1_Perception: StreamingSTTAgent.ts
 
-LICENSE:
-MIT
-*/
+LICENSE: MIT
+-->
 
 > **SOVEREIGN ALIGNMENT:** This skill is strictly executed by L8_Delivery: AgentLee.ts, L1_Perception: StreamingSTTAgent.ts. No unassigned Clones may natively execute this without Hive Mind routing.
 

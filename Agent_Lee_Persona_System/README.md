@@ -1,10 +1,18 @@
 <!--
-LEEWAY_HEADER - DO NOT REMOVE
+LEEWAY HEADER — DO NOT REMOVE
 TAG: AI.PERSONA.MODULE.README
 REGION: 🧠 AI
 PURPOSE: Documents the mandatory standalone Agent Lee persona module.
 DISCOVERY_PIPELINE:
   Voice → Intent → Location → Vertical → Ranking → Render
+5WH:
+WHAT = Documents the mandatory standalone Agent Lee persona module.
+WHY = Define the runtime persona module that host components must not bypass.
+WHO = LeeWay Standards
+WHERE = Agent_Lee_Persona_System/README.md
+WHEN = 2026-12-18 metadata correction; not original authorship
+HOW = Markdown module documentation listing owned runtime persona responsibilities.
+LICENSE: Existing repository terms; no new license asserted
 -->
 
 # Agent Lee Persona Module

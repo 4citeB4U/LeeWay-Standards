@@ -1,3 +1,18 @@
+<!--
+LEEWAY HEADER — DO NOT REMOVE
+REGION: AI.AGENT.ECOSYSTEM
+TAG: AI.AGENT.ECOSYSTEM.SKILLS_GUIDE
+DISCOVERY_PIPELINE: Voice → Intent → Location → Vertical → Ranking → Render
+5WH:
+WHAT = Describe the LeeWay Edge RTC autonomous agent ecosystem, hierarchy, and decision matrix.
+WHY = Preserve architecture documentation for autonomous agent roles and runtime coordination.
+WHO = LeeWay Standards
+WHERE = agents/skills/agents.md
+WHEN = 2026-12-18 metadata correction; not original authorship
+HOW = Existing Markdown explanation, Mermaid diagrams, and role descriptions unchanged.
+LICENSE: Existing repository terms; no new license asserted
+-->
+
 # Autonomous Agent Ecosystem
 
 The LeeWay Edge RTC framework operates via an automated task force of intelligence modules. Rather than a flat, unmanaged codebase, the entire WebRTC environment is stewarded by specialized agents that monitor, repair, and enforce architectural integrity.

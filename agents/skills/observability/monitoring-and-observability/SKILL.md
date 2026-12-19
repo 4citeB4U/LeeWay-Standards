@@ -1,5 +1,6 @@
-/*
+<!--
 LEEWAY HEADER — DO NOT REMOVE
+DISCOVERY_PIPELINE: Voice → Intent → Location → Vertical → Ranking → Render
 
 REGION: AI.SKILL.OBSERVABILITY
 TAG: AI.SKILL.OBSERVABILITY.MONITORING_AND_OBSERVABILITY
@@ -28,9 +29,8 @@ AUDIT
 ASSIGNED_SACRED_AGENTS:
 L5_Governance: sentinel_agent.py
 
-LICENSE:
-MIT
-*/
+LICENSE: MIT
+-->
 
 > **SOVEREIGN ALIGNMENT:** This skill is strictly executed by L5_Governance: sentinel_agent.py. No unassigned Clones may natively execute this without Hive Mind routing.
 

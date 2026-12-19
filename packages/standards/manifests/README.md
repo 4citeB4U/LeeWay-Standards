@@ -1,3 +1,18 @@
+<!--
+LEEWAY HEADER — DO NOT REMOVE
+REGION: LEEWAY.STANDARDS.PACKAGE
+TAG: LEEWAY.STANDARDS.PACKAGE.MANIFESTS.README
+DISCOVERY_PIPELINE: Voice → Intent → Location → Vertical → Ranking → Render
+5WH:
+WHAT = Document where agent manifests and runtime registration artifacts belong.
+WHY = Preserve package directory purpose and ownership guidance.
+WHO = LeeWay Standards
+WHERE = packages/standards/manifests/README.md
+WHEN = 2026-12-18 metadata correction; not original authorship
+HOW = Existing Markdown directory note unchanged.
+LICENSE: Existing repository terms; no new license asserted
+-->
+
 Agent manifests and runtime registration artifacts belong here.
 
 

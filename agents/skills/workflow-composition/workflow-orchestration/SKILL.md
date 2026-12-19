@@ -1,5 +1,6 @@
-/*
+<!--
 LEEWAY HEADER — DO NOT REMOVE
+DISCOVERY_PIPELINE: Voice → Intent → Location → Vertical → Ranking → Render
 
 REGION: AI.WORKFLOW
 TAG: AI.WORKFLOW.WORKFLOW_ORCHESTRATION
@@ -28,9 +29,8 @@ AUDIT
 ASSIGNED_SACRED_AGENTS:
 L2_Ingestion: RouterAgent.ts
 
-LICENSE:
-MIT
-*/
+LICENSE: MIT
+-->
 
 > **SOVEREIGN ALIGNMENT:** This skill is strictly executed by L2_Ingestion: RouterAgent.ts. No unassigned Clones may natively execute this without Hive Mind routing.
 

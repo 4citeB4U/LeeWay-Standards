@@ -1,3 +1,18 @@
+<!--
+LEEWAY HEADER — DO NOT REMOVE
+REGION: LEEWAY.STANDARDS.GOVERNANCE
+TAG: LEEWAY.STANDARDS.PERMANENT_ENGINEERING_RULES.MAIN
+DISCOVERY_PIPELINE: Voice → Intent → Location → Vertical → Ranking → Render
+5WH:
+WHAT = Define the permanent engineering rules R01-R25 and required lifecycle and prohibitions.
+WHY = Preserve binding engineering law, mission constraints, and evidence requirements.
+WHO = LeeWay Standards
+WHERE = standards/PERMANENT-ENGINEERING-RULES.md
+WHEN = 2026-12-18 metadata correction; not original authorship
+HOW = Numbered rules, required lifecycle, and prohibitions in Markdown prose.
+LICENSE: Existing repository terms; no new license asserted
+-->
+
 # LeeWay Permanent Engineering Rules
 
 Authority: LeeWay Standards. Active mission: Golden Package C3. Existing law remains authoritative.
